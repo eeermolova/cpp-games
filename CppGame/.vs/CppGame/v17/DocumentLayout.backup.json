@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\work\\\u043F\u0440\u043E\u0444.\u0434\u0435\u044F\u0442\\cpp-games\\CppGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D99910F-BF71-4FCC-8427-6666C6D31209}|CppGame.vcxproj|C:\\work\\\u043F\u0440\u043E\u0444.\u0434\u0435\u044F\u0442\\cpp-games\\CppGame\\CppGame.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5D99910F-BF71-4FCC-8427-6666C6D31209}|CppGame.vcxproj|solutionrelative:CppGame.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CppGame.cpp",
+              "DocumentMoniker": "C:\\work\\\u043F\u0440\u043E\u0444.\u0434\u0435\u044F\u0442\\cpp-games\\CppGame\\CppGame.cpp",
+              "RelativeDocumentMoniker": "CppGame.cpp",
+              "ToolTip": "C:\\work\\\u043F\u0440\u043E\u0444.\u0434\u0435\u044F\u0442\\cpp-games\\CppGame\\CppGame.cpp",
+              "RelativeToolTip": "CppGame.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-20T01:56:51.197Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
